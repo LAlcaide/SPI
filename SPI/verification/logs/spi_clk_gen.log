@@ -1,0 +1,27 @@
+run -all
+# GetModuleFileName: The specified module could not be found.
+# 
+# 
+# PASS sclk idles low when cpol=0, enable=0
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk returns to idle (cpol=0) after enable drops
+# PASS sclk idles high when cpol=1, enable=0
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk toggle gap matches DIVIDER*clk_period
+# PASS sclk returns to idle (cpol=1) after enable drops
+# Total toggles observed: 14
+# ** Note: $stop    : C:/altera/13.0sp1/SPI/spi_clk_gen_tb.sv(73)
+#    Time: 1631 ns  Iteration: 0  Instance: /spi_clk_gen_tb
+# Break in Module spi_clk_gen_tb at C:/altera/13.0sp1/SPI/spi_clk_gen_tb.sv line 73
+transcript file ""
